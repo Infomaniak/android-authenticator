@@ -12,6 +12,7 @@ plugins {
 }
 
 val androidCompileSdk: Int = rootProject.extra["androidCompileSdk"] as Int
+val androidCompileSdkMinor: Int? = rootProject.extra.properties["androidCompileSdkMinor"] as? Int
 val appTargetSdk: Int = rootProject.extra["appTargetSdk"] as Int
 val androidMinSdk: Int = rootProject.extra["androidMinSdk"] as Int
 val javaVersion: JavaVersion = rootProject.extra["javaVersion"] as JavaVersion
@@ -19,7 +20,9 @@ val javaVersion: JavaVersion = rootProject.extra["javaVersion"] as JavaVersion
 android {
     namespace = "com.infomaniak.auth"
     compileSdk {
-        version = release(androidCompileSdk)
+        version = release(androidCompileSdk) {
+            minorApiLevel = androidCompileSdkMinor
+        }
     }
 
     defaultConfig {

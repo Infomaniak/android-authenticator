@@ -2,6 +2,7 @@
 buildscript {
     extra.apply {
         set("androidCompileSdk", 37)
+        set("androidCompileSdkMinor", 2)
         set("appTargetSdk", 36)
         set("androidMinSdk", 27)
         set("javaVersion", JavaVersion.VERSION_17)

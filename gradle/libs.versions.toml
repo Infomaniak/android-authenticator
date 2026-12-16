@@ -1,6 +1,6 @@
 [versions]
 accompanistPermissions = "0.37.3"
-authenticatorCore = "1.0.4"
+authenticatorCore = "1.0.5"
 sonarqube = "7.5.0.8588"
 
 [libraries]
